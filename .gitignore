@@ -1,0 +1,30 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SQLite temporary files
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*.log
+~$*
+
+# Editor settings
+.vscode/
+.idea/
+
+# Keep portfolio files
+!*.db
+!*.sqlite
+!*.sql
+!*.csv
+!*.md
