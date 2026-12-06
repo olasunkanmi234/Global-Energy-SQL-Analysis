@@ -21,6 +21,7 @@ The project transforms real-world energy data into actionable business insights 
 | Data Source | [Our World in Data – Energy](https://catalog.ourworldindata.org/energy/owid_energy/) |
 | Total Records | 19,494 |
 | Original Columns | 130 |
+| Cleaned Columns | 132 |
 | Geographical Entities | 260 |
 | Historical Coverage | 1700–2025 |
 | Primary Analysis Period | 2000–2024 |
