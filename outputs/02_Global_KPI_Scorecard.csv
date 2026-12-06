@@ -1,0 +1,2 @@
+country,year,population,gdp,total_energy_twh,electricity_generation_twh,electricity_demand_twh,renewables_electricity_twh,fossil_fuels_electricity_twh,low_carbon_electricity_twh,nuclear_electricity_twh,renewables_electricity_share_pct,fossil_fuels_electricity_share_pct,nuclear_electricity_share_pct,low_carbon_electricity_share_pct,electricity_carbon_intensity_gco2eq_per_kwh,electricity_emissions_mtco2eq
+World,2024,8161972574.0,,164494.1,30930.23,30930.23,9877.61,18275.51,12654.72,2777.11,31.94,59.09,8.98,40.91,471.08,14570.48
