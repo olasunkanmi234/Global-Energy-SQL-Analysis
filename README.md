@@ -86,7 +86,7 @@ The project combines fundamental and advanced SQL techniques into eight structur
 - [Database](database/) — SQLite database containing raw and cleaned data.
 - [Data](data/) — Raw dataset, cleaned dataset and source documentation.
 - [SQL](sql/) — Selected fundamental and advanced SQL queries.
-- `outputs/` — Planned analytical outputs and validation reports.
+- [Outputs](outputs/) — Planned analytical outputs and validation reports.
 
 ## How to Use
 
